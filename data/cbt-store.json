@@ -1,0 +1,762 @@
+{
+  "settings": {
+    "schoolName": "SDN 2 Nguneng",
+    "academicYear": "2025/2026",
+    "academicClasses": [
+      "4A",
+      "4B",
+      "5A",
+      "5B",
+      "6A",
+      "6B"
+    ],
+    "examTitleBanner": "Tes Kemampuan Akademik (TKA) Berbasis Komputer",
+    "operatorPin": "123456",
+    "themeColor": "blue",
+    "spreadsheetId": "1i5Gq3Z0t_lgT4G3itlk1xVYrrtTF3zo6TQLdIKnlatI",
+    "lastSheetsSyncAt": "2026-11-29T14:48:50.833Z"
+  },
+  "exams": [
+    {
+      "id": "tka-literasi-k6",
+      "title": "TKA Literasi Membaca — Paket A",
+      "subject": "Bahasa Indonesia",
+      "grade": "Kelas 6",
+      "durationMinutes": 45,
+      "token": "NGNEBMC",
+      "isActive": true,
+      "showResultToStudent": true,
+      "description": "Meliputi Pilgan Tunggal ABCD, Pilgan Kompleks, Benar/Salah, dan Sesuai/Tidak Sesuai berbasis teks TKA SD.",
+      "updatedAt": "2026-11-29T13:38:56.755Z",
+      "questions": [
+        {
+          "id": "lit-1",
+          "type": "single",
+          "stimulus": "Setiap Jumat pagi, siswa SDN 2 Nguneng mengikuti kegiatan \"Jumat Bersih dan Tanam\". Siswa kelas 4 hingga kelas 6 membawa bibit tanaman toga seperti jahe, kunyit, dan serai untuk ditanam di kebun sekolah. Hasil panen tanaman tersebut dimanfaatkan untuk kegiatan UKS dan pembelajaran IPAS.",
+          "prompt": "Berdasarkan bacaan di atas, apa tujuan utama kegiatan penanaman tanaman toga di SDN 2 Nguneng?",
+          "options": [
+            "Untuk dijual ke pasar desa setiap akhir pekan",
+            "Dimanfaatkan untuk kegiatan UKS dan pembelajaran IPAS",
+            "Menggantikan seluruh pelajaran olahraga di hari Jumat",
+            "Menghiasi ruang kepala sekolah saja"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pada kalimat terakhir bacaan dijelaskan bahwa hasil panen dimanfaatkan untuk kegiatan UKS dan pembelajaran IPAS."
+        },
+        {
+          "id": "lit-2",
+          "type": "complex",
+          "stimulus": "Pagi itu langit desa tampak mendung. Raka tetap mengayuh sepedanya lebih cepat agar tidak kehujanan di jalan menuju sekolah. Sesampainya di gerbang, bel masuk belum berbunyi. Raka merasa lega karena masih sempat menaruh tas dan membantu piket menyapu kelas.",
+          "prompt": "Pilihlah dua pernyataan yang tepat mengenai sikap Raka dalam cerita tersebut!",
+          "options": [
+            "Raka berusaha datang tepat waktu meskipun cuaca mendung",
+            "Raka menunda berangkat karena takut kehujanan",
+            "Raka peduli kebersihan dengan membantu piket menyapu kelas",
+            "Raka datang terlambat setelah bel masuk berbunyi"
+          ],
+          "correctIndices": [
+            0,
+            2
+          ],
+          "explanation": "Raka mengayuh sepeda lebih cepat agar tiba sebelum bel (tepat waktu) dan membantu piket menyapu kelas."
+        },
+        {
+          "id": "lit-3",
+          "type": "true_false",
+          "stimulus": "Sampah plastik membutuhkan waktu ratusan tahun untuk terurai secara alami di dalam tanah. Oleh karena itu, sekolah menerapkan program membawa botol minum isi ulang (tumbler) dari rumah untuk mengurangi sampah botol plastik sekali pakai di lingkungan kantin.",
+          "prompt": "Tentukan Benar atau Salah untuk setiap pernyataan berikut berdasarkan teks!",
+          "statements": [
+            {
+              "text": "Sampah plastik dapat hancur di tanah hanya dalam waktu beberapa hari.",
+              "answer": false
+            },
+            {
+              "text": "Program membawa tumbler bertujuan mengurangi sampah botol plastik sekali pakai.",
+              "answer": true
+            },
+            {
+              "text": "Kebijakan membawa botol minum isi ulang diterapkan di lingkungan sekolah.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "lit-4",
+          "type": "match_agree",
+          "stimulus": "Perpustakaan SDN 2 Nguneng mencatat peminjaman buku selama tiga bulan: Januari sebanyak 120 buku, Februari sebanyak 145 buku, dan Maret sebanyak 180 buku. Peningkatan ini terjadi setelah pojok baca di setiap kelas diperbarui dengan buku cerita bergambar.",
+          "prompt": "Tentukan apakah pernyataan berikut Sesuai atau Tidak Sesuai dengan isi bacaan!",
+          "statements": [
+            {
+              "text": "Jumlah buku yang dipinjam pada bulan Maret lebih banyak daripada bulan Januari.",
+              "answer": true
+            },
+            {
+              "text": "Peminjaman buku mengalami penurunan pada bulan Februari.",
+              "answer": false
+            },
+            {
+              "text": "Pembaruan pojok baca ikut mendorong minat pinjam buku siswa.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "lit-5",
+          "type": "single",
+          "prompt": "Manakah kalimat berikut yang menggunakan ejaan huruf kapital dan tanda baca yang benar?",
+          "options": [
+            "ibu pergi ke pasar ponorogo pada hari minggu.",
+            "Ibu pergi ke Pasar Ponorogo pada hari Minggu.",
+            "Ibu pergi ke pasar Ponorogo pada Hari minggu.",
+            "ibu Pergi ke pasar ponorogo pada hari Minggu."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "lit-6",
+          "type": "single",
+          "prompt": "Sinonim dari kata \"tekun\" dalam kalimat \"Siti belajar dengan tekun menjelang ujian\" adalah...",
+          "options": [
+            "Giat dan bersungguh-sungguh",
+            "Cepat dan tergesa-gesa",
+            "Santai dan jarang membaca",
+            "Ragu-ragu dalam menjawab"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "tka-numerasi-k6",
+      "title": "TKA Numerasi Matematika — Paket A",
+      "subject": "Matematika",
+      "grade": "Kelas 6",
+      "durationMinutes": 60,
+      "token": "NGN6NUM",
+      "isActive": false,
+      "showResultToStudent": true,
+      "description": "Menguji operasi bilangan, pecahan, bangun datar/ruang dengan soal Pilgan Tunggal, Kompleks, Benar/Salah, dan Sesuai/Tidak Sesuai.",
+      "updatedAt": "2026-11-28T01:01:15.406Z",
+      "questions": [
+        {
+          "id": "num-1",
+          "type": "single",
+          "prompt": "Hasil dari 2.450 - 785 + 340 adalah...",
+          "options": [
+            "1.905",
+            "2.005",
+            "2.105",
+            "1.995"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "num-2",
+          "type": "complex",
+          "stimulus": "Koperasi SDN 2 Nguneng memiliki persediaan 12 kotak pensil. Setiap kotak berisi 15 buah pensil. Semua pensil tersebut dibagikan sama banyak kepada 30 siswa.",
+          "prompt": "Pilihlah dua pernyataan yang bernilai benar dari informasi di atas!",
+          "options": [
+            "Jumlah seluruh pensil yang tersedia adalah 180 buah",
+            "Setiap siswa menerima 5 pensil",
+            "Setiap siswa menerima 6 pensil",
+            "Jika dibagi ke 15 siswa, setiap siswa menerima 10 pensil"
+          ],
+          "correctIndices": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "num-3",
+          "type": "true_false",
+          "stimulus": "Sebuah taman sekolah berbentuk persegi panjang memiliki panjang 18 meter dan lebar 12 meter.",
+          "prompt": "Tentukan Benar atau Salah untuk setiap pernyataan tentang ukuran taman tersebut!",
+          "statements": [
+            {
+              "text": "Keliling taman tersebut adalah 60 meter.",
+              "answer": true
+            },
+            {
+              "text": "Luas taman tersebut adalah 200 meter persegi.",
+              "answer": false
+            },
+            {
+              "text": "Selisih panjang dan lebar taman adalah 6 meter.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "num-4",
+          "type": "match_agree",
+          "stimulus": "Data nilai ulangan harian Matematika 5 siswa adalah: 80, 90, 75, 85, dan 70.",
+          "prompt": "Tentukan Sesuai atau Tidak Sesuai untuk pernyataan berikut!",
+          "statements": [
+            {
+              "text": "Rata-rata (mean) nilai kelima siswa tersebut adalah 80.",
+              "answer": true
+            },
+            {
+              "text": "Nilai tertinggi yang diperoleh siswa adalah 85.",
+              "answer": false
+            },
+            {
+              "text": "Jumlah seluruh nilai kelima siswa adalah 400.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "num-5",
+          "type": "single",
+          "prompt": "FPB (Faktor Persekutuan Terbesar) dari bilangan 24 dan 36 adalah...",
+          "options": [
+            "6",
+            "8",
+            "12",
+            "72"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "tka-ipas-k6",
+      "title": "TKA IPAS Terpadu — Paket A",
+      "subject": "IPAS",
+      "grade": "Kelas 6",
+      "durationMinutes": 45,
+      "token": "NGN6IPA",
+      "isActive": false,
+      "showResultToStudent": true,
+      "description": "Evaluasi IPAS mengenai ekosistem, energi, tata surya, serta keragaman budaya Indonesia.",
+      "updatedAt": "2026-11-28T01:01:19.678Z",
+      "questions": [
+        {
+          "id": "ipa-1",
+          "type": "single",
+          "prompt": "Pada rantai makanan di sawah: Padi -> Belalang -> Katak -> Ular. Jika populasi katak menurun drastis, dampak yang paling mungkin terjadi adalah...",
+          "options": [
+            "Populasi belalang meningkat dan populasi ular menurun",
+            "Populasi padi meningkat pesat",
+            "Populasi belalang ikut punah seketika",
+            "Populasi ular bertambah dua kali lipat"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "ipa-2",
+          "type": "true_false",
+          "prompt": "Tentukan Benar atau Salah untuk pernyataan tentang sumber energi dan perubahan wujud berikut!",
+          "statements": [
+            {
+              "text": "Panel surya mengubah energi cahaya matahari menjadi energi listrik.",
+              "answer": true
+            },
+            {
+              "text": "Perubahan wujud dari gas menjadi cair disebut menguap.",
+              "answer": false
+            },
+            {
+              "text": "Rotasi bumi pada porosnya menyebabkan terjadinya siang dan malam.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "ipa-3",
+          "type": "match_agree",
+          "prompt": "Tentukan Sesuai atau Tidak Sesuai untuk pernyataan berikut tentang tata surya dan tumbuhan!",
+          "statements": [
+            {
+              "text": "Planet Saturnus memiliki cincin yang tersusun dari es dan debu.",
+              "answer": true
+            },
+            {
+              "text": "Bagian tumbuhan yang menyerap air dan mineral dari tanah adalah daun.",
+              "answer": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tka-1795751593146-taou",
+      "title": "TKA — Soal TKA Bahasa Indonesia Kelas 6 Nguneng 30 Soal",
+      "subject": "Bahasa Indonesia",
+      "grade": "Kelas 6",
+      "durationMinutes": 60,
+      "token": "NGN6TKA",
+      "isActive": true,
+      "showResultToStudent": true,
+      "description": "Diimpor dari file Soal_TKA_Bahasa_Indonesia_Kelas_6_Nguneng_30_Soal.xlsx.",
+      "updatedAt": "2026-11-27T03:53:13.146Z",
+      "questions": [
+        {
+          "id": "xls-1795751588474-0",
+          "type": "single",
+          "stimulus": "Desa Sumberarum mengalami musim kemarau panjang. Warga tetap mendapat air bersih karena kelompok pemuda merawat tiga sumur resapan. Setiap pekan, mereka membersihkan saluran yang menuju sumur. Air hujan yang turun pada awal musim penghujan diarahkan ke saluran tersebut. Ketua kelompok menjelaskan bahwa sumur resapan membantu air masuk ke dalam tanah sehingga persediaan air tanah dapat terjaga.",
+          "prompt": "Mengapa warga Desa Sumberarum masih memiliki persediaan air saat kemarau panjang?",
+          "options": [
+            "Warga membatasi penggunaan air hanya pada malam hari.",
+            "Pemuda merawat sumur resapan dan salurannya.",
+            "Hujan turun setiap hari selama musim kemarau.",
+            "Warga mengambil air dari desa lain."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-1",
+          "type": "single",
+          "stimulus": "Desa Sumberarum mengalami musim kemarau panjang. Warga tetap mendapat air bersih karena kelompok pemuda merawat tiga sumur resapan. Setiap pekan, mereka membersihkan saluran yang menuju sumur. Air hujan yang turun pada awal musim penghujan diarahkan ke saluran tersebut. Ketua kelompok menjelaskan bahwa sumur resapan membantu air masuk ke dalam tanah sehingga persediaan air tanah dapat terjaga.",
+          "prompt": "Makna kata *persediaan* pada teks tersebut paling tepat adalah ....",
+          "options": [
+            "kumpulan barang yang akan dijual",
+            "cadangan yang disiapkan untuk digunakan",
+            "alat untuk mengalirkan air",
+            "kegiatan menjaga kebersihan"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-2",
+          "type": "single",
+          "stimulus": "Desa Sumberarum mengalami musim kemarau panjang. Warga tetap mendapat air bersih karena kelompok pemuda merawat tiga sumur resapan. Setiap pekan, mereka membersihkan saluran yang menuju sumur. Air hujan yang turun pada awal musim penghujan diarahkan ke saluran tersebut. Ketua kelompok menjelaskan bahwa sumur resapan membantu air masuk ke dalam tanah sehingga persediaan air tanah dapat terjaga.",
+          "prompt": "Jika saluran menuju sumur resapan tersumbat, akibat yang paling mungkin terjadi adalah ....",
+          "options": [
+            "air hujan lebih banyak terserap ke tanah",
+            "sumur resapan tidak menerima aliran air hujan secara optimal",
+            "persediaan air tanah langsung bertambah",
+            "warga tidak membutuhkan air bersih lagi"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-3",
+          "type": "single",
+          "stimulus": "Desa Sumberarum mengalami musim kemarau panjang. Warga tetap mendapat air bersih karena kelompok pemuda merawat tiga sumur resapan. Setiap pekan, mereka membersihkan saluran yang menuju sumur. Air hujan yang turun pada awal musim penghujan diarahkan ke saluran tersebut. Ketua kelompok menjelaskan bahwa sumur resapan membantu air masuk ke dalam tanah sehingga persediaan air tanah dapat terjaga.",
+          "prompt": "Simpulan yang paling sesuai dengan isi teks adalah ....",
+          "options": [
+            "Upaya sederhana yang dilakukan bersama dapat membantu menjaga ketersediaan air.",
+            "Sumur resapan hanya bermanfaat ketika musim kemarau.",
+            "Menjaga air tanah merupakan tugas kelompok pemuda saja.",
+            "Air hujan sebaiknya dialirkan langsung ke sungai."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "xls-1795751588474-4",
+          "type": "single",
+          "stimulus": "Pagi itu, Lila menemukan dompet kecil di dekat gerbang sekolah. Di dalamnya ada kartu perpustakaan dan sejumlah uang. Bima menyarankan agar uang itu digunakan untuk membeli makanan karena tidak ada orang yang melihat. Lila menolak. Ia menyerahkan dompet kepada guru piket. Tidak lama kemudian, seorang siswa kelas V datang dengan wajah cemas. Dompet itu milik kakaknya yang sedang mengikuti lomba. Setelah memastikan isi dompet, guru menyerahkannya kepada siswa tersebut.",
+          "prompt": "Sifat Lila yang paling jelas terlihat dalam cerita adalah ....",
+          "options": [
+            "jujur dan bertanggung jawab",
+            "mudah tergoda dan ceroboh",
+            "pemalu dan tidak percaya diri",
+            "ingin dipuji oleh teman-temannya"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "xls-1795751588474-5",
+          "type": "single",
+          "stimulus": "Pagi itu, Lila menemukan dompet kecil di dekat gerbang sekolah. Di dalamnya ada kartu perpustakaan dan sejumlah uang. Bima menyarankan agar uang itu digunakan untuk membeli makanan karena tidak ada orang yang melihat. Lila menolak. Ia menyerahkan dompet kepada guru piket. Tidak lama kemudian, seorang siswa kelas V datang dengan wajah cemas. Dompet itu milik kakaknya yang sedang mengikuti lomba. Setelah memastikan isi dompet, guru menyerahkannya kepada siswa tersebut.",
+          "prompt": "Mengapa pemilik dompet datang dengan wajah cemas?",
+          "options": [
+            "Ia takut terlambat mengikuti pelajaran.",
+            "Ia kehilangan benda yang berisi uang dan kartu penting.",
+            "Ia dimarahi guru piket.",
+            "Ia tidak menemukan ruang lomba."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-6",
+          "type": "single",
+          "stimulus": "Pagi itu, Lila menemukan dompet kecil di dekat gerbang sekolah. Di dalamnya ada kartu perpustakaan dan sejumlah uang. Bima menyarankan agar uang itu digunakan untuk membeli makanan karena tidak ada orang yang melihat. Lila menolak. Ia menyerahkan dompet kepada guru piket. Tidak lama kemudian, seorang siswa kelas V datang dengan wajah cemas. Dompet itu milik kakaknya yang sedang mengikuti lomba. Setelah memastikan isi dompet, guru menyerahkannya kepada siswa tersebut.",
+          "prompt": "Ungkapan *wajah cemas* pada cerita menggambarkan seseorang yang ....",
+          "options": [
+            "merasa sangat gembira",
+            "sedang mengantuk",
+            "merasa khawatir atau gelisah",
+            "sedang marah kepada orang lain"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "xls-1795751588474-7",
+          "type": "single",
+          "stimulus": "Pagi itu, Lila menemukan dompet kecil di dekat gerbang sekolah. Di dalamnya ada kartu perpustakaan dan sejumlah uang. Bima menyarankan agar uang itu digunakan untuk membeli makanan karena tidak ada orang yang melihat. Lila menolak. Ia menyerahkan dompet kepada guru piket. Tidak lama kemudian, seorang siswa kelas V datang dengan wajah cemas. Dompet itu milik kakaknya yang sedang mengikuti lomba. Setelah memastikan isi dompet, guru menyerahkannya kepada siswa tersebut.",
+          "prompt": "Respons yang paling tepat terhadap tindakan Lila adalah ....",
+          "options": [
+            "menganggap tindakannya tidak perlu karena dompet bukan miliknya",
+            "menyesalkan Lila karena tidak mengambil uang tersebut",
+            "menghargai kejujurannya karena membantu mengembalikan barang kepada pemilik",
+            "menertawakan Lila karena melibatkan guru"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "xls-1795751588474-8",
+          "type": "single",
+          "stimulus": "Bacalah informasi berikut. Bank Sampah Melati menerima sampah kertas dan plastik bersih setiap hari Sabtu pukul 08.00–10.00. Sampah harus dipisahkan berdasarkan jenisnya. Hasil penjualan sampah digunakan untuk membeli bibit tanaman di lingkungan kampung. Warga yang menyetorkan sampah mendapat catatan jumlah setoran pada buku tabungan sampah.",
+          "prompt": "Apa tujuan utama hasil penjualan sampah menurut teks?",
+          "options": [
+            "membayar petugas kebersihan setiap hari",
+            "membeli bibit tanaman untuk lingkungan kampung",
+            "membeli peralatan olahraga warga",
+            "membangun tempat parkir baru"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-9",
+          "type": "single",
+          "stimulus": "Bacalah informasi berikut. Bank Sampah Melati menerima sampah kertas dan plastik bersih setiap hari Sabtu pukul 08.00–10.00. Sampah harus dipisahkan berdasarkan jenisnya. Hasil penjualan sampah digunakan untuk membeli bibit tanaman di lingkungan kampung. Warga yang menyetorkan sampah mendapat catatan jumlah setoran pada buku tabungan sampah.",
+          "prompt": "Rani memiliki botol plastik bekas yang masih kotor pada Jumat malam. Tindakan paling tepat agar sampahnya dapat diterima adalah ....",
+          "options": [
+            "mencampurnya dengan sampah kertas",
+            "membawanya tanpa dibersihkan pada hari Minggu",
+            "membersihkan botol dan memisahkannya dari sampah kertas sebelum Sabtu pagi",
+            "membakarnya agar volumenya berkurang"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "xls-1795751588474-10",
+          "type": "single",
+          "stimulus": "Bacalah informasi berikut. Bank Sampah Melati menerima sampah kertas dan plastik bersih setiap hari Sabtu pukul 08.00–10.00. Sampah harus dipisahkan berdasarkan jenisnya. Hasil penjualan sampah digunakan untuk membeli bibit tanaman di lingkungan kampung. Warga yang menyetorkan sampah mendapat catatan jumlah setoran pada buku tabungan sampah.",
+          "prompt": "Pernyataan yang paling tepat menggambarkan hubungan kegiatan bank sampah dengan lingkungan adalah ....",
+          "options": [
+            "Bank sampah membuat warga tidak perlu memilah sampah.",
+            "Pemilahan sampah membantu pengelolaan sampah dan hasilnya mendukung penghijauan.",
+            "Semua sampah dapat langsung dijual tanpa dipisahkan.",
+            "Kegiatan bank sampah hanya menguntungkan pengurus."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-11",
+          "type": "single",
+          "stimulus": "Bacalah informasi berikut. Bank Sampah Melati menerima sampah kertas dan plastik bersih setiap hari Sabtu pukul 08.00–10.00. Sampah harus dipisahkan berdasarkan jenisnya. Hasil penjualan sampah digunakan untuk membeli bibit tanaman di lingkungan kampung. Warga yang menyetorkan sampah mendapat catatan jumlah setoran pada buku tabungan sampah.",
+          "prompt": "Jika warga datang pada Sabtu pukul 10.30, kesimpulan yang paling tepat adalah ....",
+          "options": [
+            "warga masih dapat menyetor karena bank buka sepanjang hari",
+            "warga harus menunggu sampai hari Minggu",
+            "waktu penerimaan sampah pada hari itu sudah berakhir",
+            "bank sampah hanya menerima sampah pada sore hari"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "xls-1795751588474-12",
+          "type": "single",
+          "stimulus": "Raka dan Nino mendapat tugas membuat poster hemat energi. Raka ingin menulis banyak kalimat agar semua informasi masuk. Nino mengusulkan kalimat singkat disertai gambar lampu dan sakelar. Mereka mencoba dua rancangan. Ketika dibaca dari jarak beberapa langkah, rancangan kedua lebih mudah dipahami. Raka akhirnya setuju mengurangi kalimat dan memperbesar tulisan ajakan.",
+          "prompt": "Mengapa Raka akhirnya menyetujui usul Nino?",
+          "options": [
+            "Rancangan kedua lebih mudah dipahami dari jarak tertentu.",
+            "Nino tidak mau mengerjakan tugas bersama.",
+            "Poster harus selalu berisi banyak gambar.",
+            "Raka ingin menyelesaikan tugas lebih cepat tanpa membaca."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "xls-1795751588474-13",
+          "type": "single",
+          "stimulus": "Raka dan Nino mendapat tugas membuat poster hemat energi. Raka ingin menulis banyak kalimat agar semua informasi masuk. Nino mengusulkan kalimat singkat disertai gambar lampu dan sakelar. Mereka mencoba dua rancangan. Ketika dibaca dari jarak beberapa langkah, rancangan kedua lebih mudah dipahami. Raka akhirnya setuju mengurangi kalimat dan memperbesar tulisan ajakan.",
+          "prompt": "Ide pokok paragraf tersebut adalah ....",
+          "options": [
+            "Raka tidak menyukai tugas membuat poster.",
+            "Pemilihan rancangan poster berdasarkan kemudahan pembaca memahami pesan.",
+            "Gambar lampu selalu lebih menarik daripada tulisan.",
+            "Poster hemat energi harus dibuat oleh satu orang."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-14",
+          "type": "single",
+          "stimulus": "Raka dan Nino mendapat tugas membuat poster hemat energi. Raka ingin menulis banyak kalimat agar semua informasi masuk. Nino mengusulkan kalimat singkat disertai gambar lampu dan sakelar. Mereka mencoba dua rancangan. Ketika dibaca dari jarak beberapa langkah, rancangan kedua lebih mudah dipahami. Raka akhirnya setuju mengurangi kalimat dan memperbesar tulisan ajakan.",
+          "prompt": "Jika poster akan ditempel di lorong sekolah yang ramai, pilihan desain yang paling efektif adalah ....",
+          "options": [
+            "paragraf panjang dengan huruf kecil",
+            "warna tulisan dan latar yang sama",
+            "pesan singkat, huruf jelas, dan gambar yang mendukung",
+            "seluruh informasi ditulis tanpa judul"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "xls-1795751588474-15",
+          "type": "single",
+          "stimulus": "Raka dan Nino mendapat tugas membuat poster hemat energi. Raka ingin menulis banyak kalimat agar semua informasi masuk. Nino mengusulkan kalimat singkat disertai gambar lampu dan sakelar. Mereka mencoba dua rancangan. Ketika dibaca dari jarak beberapa langkah, rancangan kedua lebih mudah dipahami. Raka akhirnya setuju mengurangi kalimat dan memperbesar tulisan ajakan.",
+          "prompt": "Nilai yang dapat diterapkan dari kerja sama Raka dan Nino adalah ....",
+          "options": [
+            "mempertahankan pendapat sendiri agar terlihat unggul",
+            "menguji gagasan dan menerima saran yang lebih efektif",
+            "menghindari perbedaan pendapat dalam kelompok",
+            "menyerahkan seluruh pekerjaan kepada teman"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-16",
+          "type": "single",
+          "stimulus": "Pada awalnya, halaman sekolah sering tergenang setelah hujan. Air sulit meresap karena sebagian besar permukaan tanah tertutup paving. Sekolah kemudian membuat lubang biopori di beberapa titik dan menanam tanaman di sekitarnya. Setelah beberapa bulan, genangan berkurang. Guru tetap mengingatkan siswa agar tidak membuang sampah ke saluran air.",
+          "prompt": "Penyebab utama genangan sebelum sekolah membuat lubang biopori adalah ....",
+          "options": [
+            "tanaman di halaman terlalu banyak",
+            "air sulit meresap karena permukaan tanah banyak tertutup paving",
+            "siswa terlalu sering menyiram tanaman",
+            "saluran air selalu kering"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-17",
+          "type": "single",
+          "stimulus": "Pada awalnya, halaman sekolah sering tergenang setelah hujan. Air sulit meresap karena sebagian besar permukaan tanah tertutup paving. Sekolah kemudian membuat lubang biopori di beberapa titik dan menanam tanaman di sekitarnya. Setelah beberapa bulan, genangan berkurang. Guru tetap mengingatkan siswa agar tidak membuang sampah ke saluran air.",
+          "prompt": "Mengapa guru masih mengingatkan siswa agar tidak membuang sampah ke saluran air?",
+          "options": [
+            "Karena biopori tidak boleh digunakan saat hujan.",
+            "Karena sampah dapat menyumbat saluran dan menghambat aliran air.",
+            "Karena tanaman membutuhkan sampah plastik.",
+            "Karena genangan hanya terjadi jika tidak ada sampah."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "xls-1795751588474-18",
+          "type": "single",
+          "stimulus": "Pada awalnya, halaman sekolah sering tergenang setelah hujan. Air sulit meresap karena sebagian besar permukaan tanah tertutup paving. Sekolah kemudian membuat lubang biopori di beberapa titik dan menanam tanaman di sekitarnya. Setelah beberapa bulan, genangan berkurang. Guru tetap mengingatkan siswa agar tidak membuang sampah ke saluran air.",
+          "prompt": "Pernyataan yang merupakan simpulan berdasarkan perubahan kondisi halaman adalah ....",
+          "options": [
+            "Tindakan memperbaiki resapan air dapat membantu mengurangi genangan.",
+            "Paving selalu menyebabkan banjir besar.",
+            "Menanam tanaman tidak berhubungan dengan kondisi tanah.",
+            "Genangan dapat diatasi hanya dengan membuang sampah."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "xls-1795751588474-19",
+          "type": "single",
+          "stimulus": "Pada awalnya, halaman sekolah sering tergenang setelah hujan. Air sulit meresap karena sebagian besar permukaan tanah tertutup paving. Sekolah kemudian membuat lubang biopori di beberapa titik dan menanam tanaman di sekitarnya. Setelah beberapa bulan, genangan berkurang. Guru tetap mengingatkan siswa agar tidak membuang sampah ke saluran air.",
+          "prompt": "Apa hubungan antara tindakan membuat biopori dan hasil yang diperoleh sekolah?",
+          "options": [
+            "Biopori mempercepat air masuk ke tanah sehingga genangan berkurang.",
+            "Biopori membuat hujan turun lebih sedikit.",
+            "Biopori mengubah air hujan menjadi air minum secara langsung.",
+            "Biopori mencegah semua jenis sampah masuk ke halaman."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "xls-1795751588474-20",
+          "type": "true_false",
+          "stimulus": "Pada awalnya, halaman sekolah sering tergenang setelah hujan. Air sulit meresap karena sebagian besar permukaan tanah tertutup paving. Sekolah kemudian membuat lubang biopori di beberapa titik dan menanam tanaman di sekitarnya. Setelah beberapa bulan, genangan berkurang. Guru tetap mengingatkan siswa agar tidak membuang sampah ke saluran air.",
+          "prompt": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan berdasarkan teks.",
+          "statements": [
+            {
+              "text": "Genangan berkurang setelah sekolah membuat lubang biopori dan menanam tanaman.",
+              "answer": true
+            },
+            {
+              "text": "Sebelum perbaikan, air mudah meresap karena seluruh halaman berupa tanah terbuka.",
+              "answer": false
+            },
+            {
+              "text": "Menjaga saluran air tetap bersih masih diperlukan meskipun sudah ada biopori.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "xls-1795751588474-21",
+          "type": "true_false",
+          "stimulus": "Pagi itu, Lila menemukan dompet kecil di dekat gerbang sekolah. Di dalamnya ada kartu perpustakaan dan sejumlah uang. Bima menyarankan agar uang itu digunakan untuk membeli makanan karena tidak ada orang yang melihat. Lila menolak. Ia menyerahkan dompet kepada guru piket. Tidak lama kemudian, seorang siswa kelas V datang dengan wajah cemas. Dompet itu milik kakaknya yang sedang mengikuti lomba. Setelah memastikan isi dompet, guru menyerahkannya kepada siswa tersebut.",
+          "prompt": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan berdasarkan cerita.",
+          "statements": [
+            {
+              "text": "Lila menyerahkan dompet yang ditemukan kepada guru piket.",
+              "answer": true
+            },
+            {
+              "text": "Bima menyarankan agar dompet segera dikembalikan kepada pemiliknya.",
+              "answer": false
+            },
+            {
+              "text": "Pemilik dompet merasa cemas sebelum dompetnya ditemukan kembali.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "xls-1795751588474-22",
+          "type": "true_false",
+          "stimulus": "Bank Sampah Melati menerima sampah kertas dan plastik bersih setiap hari Sabtu pukul 08.00–10.00. Sampah harus dipisahkan berdasarkan jenisnya. Hasil penjualan sampah digunakan untuk membeli bibit tanaman di lingkungan kampung. Warga yang menyetorkan sampah mendapat catatan jumlah setoran pada buku tabungan sampah.",
+          "prompt": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan berdasarkan teks.",
+          "statements": [
+            {
+              "text": "Bank Sampah Melati menerima setoran setiap hari Sabtu.",
+              "answer": true
+            },
+            {
+              "text": "Sampah kertas dan plastik boleh dicampur sebelum disetorkan.",
+              "answer": false
+            },
+            {
+              "text": "Hasil penjualan sampah dimanfaatkan untuk membeli bibit tanaman.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "xls-1795751588474-23",
+          "type": "true_false",
+          "stimulus": "Raka dan Nino mendapat tugas membuat poster hemat energi. Raka ingin menulis banyak kalimat agar semua informasi masuk. Nino mengusulkan kalimat singkat disertai gambar lampu dan sakelar. Mereka mencoba dua rancangan. Ketika dibaca dari jarak beberapa langkah, rancangan kedua lebih mudah dipahami. Raka akhirnya setuju mengurangi kalimat dan memperbesar tulisan ajakan.",
+          "prompt": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan berdasarkan teks.",
+          "statements": [
+            {
+              "text": "Raka langsung menerima usul Nino tanpa mencoba rancangan.",
+              "answer": false
+            },
+            {
+              "text": "Mereka membandingkan dua rancangan sebelum menentukan pilihan.",
+              "answer": true
+            },
+            {
+              "text": "Rancangan yang dipilih menggunakan pesan singkat dan tulisan lebih besar.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "xls-1795751588474-24",
+          "type": "true_false",
+          "stimulus": "Di tepi hutan, seekor burung kecil melihat api mulai membakar rumput kering. Ia segera terbang ke sungai, mengambil air dengan paruhnya, lalu menjatuhkannya ke arah api. Burung lain menertawakannya karena air yang dibawa sangat sedikit. Burung kecil menjawab, “Setidaknya aku melakukan bagian yang bisa kulakukan.” Tidak lama kemudian, hewan-hewan lain ikut membantu memberi tahu penjaga hutan.",
+          "prompt": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan berdasarkan cerita.",
+          "statements": [
+            {
+              "text": "Burung kecil memilih diam karena merasa usahanya tidak berarti.",
+              "answer": false
+            },
+            {
+              "text": "Hewan lain akhirnya ikut membantu setelah mengetahui tindakan burung kecil.",
+              "answer": true
+            },
+            {
+              "text": "Cerita menunjukkan bahwa tindakan kecil dapat mendorong kepedulian bersama.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "xls-1795751588474-25",
+          "type": "match_agree",
+          "stimulus": "Desa Sumberarum mengalami musim kemarau panjang. Warga tetap mendapat air bersih karena kelompok pemuda merawat tiga sumur resapan. Setiap pekan, mereka membersihkan saluran yang menuju sumur. Air hujan yang turun pada awal musim penghujan diarahkan ke saluran tersebut. Ketua kelompok menjelaskan bahwa sumur resapan membantu air masuk ke dalam tanah sehingga persediaan air tanah dapat terjaga.",
+          "prompt": "Tentukan Sesuai (S) atau Tidak Sesuai (TS) untuk setiap pernyataan berdasarkan isi teks.",
+          "statements": [
+            {
+              "text": "Pemuda membersihkan saluran menuju sumur secara rutin.",
+              "answer": true
+            },
+            {
+              "text": "Sumur resapan dibuat untuk mengalirkan seluruh air hujan langsung ke sungai.",
+              "answer": false
+            },
+            {
+              "text": "Perawatan sumur resapan dapat membantu menjaga persediaan air tanah.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "xls-1795751588474-26",
+          "type": "match_agree",
+          "stimulus": "Pagi itu, Lila menemukan dompet kecil di dekat gerbang sekolah. Di dalamnya ada kartu perpustakaan dan sejumlah uang. Bima menyarankan agar uang itu digunakan untuk membeli makanan karena tidak ada orang yang melihat. Lila menolak. Ia menyerahkan dompet kepada guru piket. Tidak lama kemudian, seorang siswa kelas V datang dengan wajah cemas. Dompet itu milik kakaknya yang sedang mengikuti lomba. Setelah memastikan isi dompet, guru menyerahkannya kepada siswa tersebut.",
+          "prompt": "Tentukan Sesuai (S) atau Tidak Sesuai (TS) untuk setiap pernyataan berdasarkan cerita.",
+          "statements": [
+            {
+              "text": "Tindakan Lila menunjukkan sikap jujur.",
+              "answer": true
+            },
+            {
+              "text": "Saran Bima merupakan contoh perilaku bertanggung jawab terhadap barang temuan.",
+              "answer": false
+            },
+            {
+              "text": "Mengembalikan barang kepada pemiliknya dapat mengurangi kekhawatiran orang lain.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "xls-1795751588474-27",
+          "type": "match_agree",
+          "stimulus": "Bank Sampah Melati menerima sampah kertas dan plastik bersih setiap hari Sabtu pukul 08.00–10.00. Sampah harus dipisahkan berdasarkan jenisnya. Hasil penjualan sampah digunakan untuk membeli bibit tanaman di lingkungan kampung. Warga yang menyetorkan sampah mendapat catatan jumlah setoran pada buku tabungan sampah.",
+          "prompt": "Tentukan Sesuai (S) atau Tidak Sesuai (TS) untuk setiap pernyataan berdasarkan isi teks.",
+          "statements": [
+            {
+              "text": "Warga perlu memisahkan sampah kertas dan plastik sebelum menyetor.",
+              "answer": true
+            },
+            {
+              "text": "Warga dapat menyetor sampah pada Sabtu pukul 11.00 sesuai jadwal yang tertulis.",
+              "answer": false
+            },
+            {
+              "text": "Program bank sampah menghubungkan pengelolaan sampah dengan penghijauan kampung.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "xls-1795751588474-28",
+          "type": "match_agree",
+          "stimulus": "Raka dan Nino mendapat tugas membuat poster hemat energi. Raka ingin menulis banyak kalimat agar semua informasi masuk. Nino mengusulkan kalimat singkat disertai gambar lampu dan sakelar. Mereka mencoba dua rancangan. Ketika dibaca dari jarak beberapa langkah, rancangan kedua lebih mudah dipahami. Raka akhirnya setuju mengurangi kalimat dan memperbesar tulisan ajakan.",
+          "prompt": "Tentukan Sesuai (S) atau Tidak Sesuai (TS) untuk setiap pernyataan berdasarkan isi teks.",
+          "statements": [
+            {
+              "text": "Rancangan poster dinilai dengan mempertimbangkan kemudahan pembaca memahami pesan.",
+              "answer": true
+            },
+            {
+              "text": "Raka tetap mempertahankan semua kalimat panjang setelah membandingkan rancangan.",
+              "answer": false
+            },
+            {
+              "text": "Menerima saran setelah menguji hasil merupakan bentuk kerja sama yang baik.",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "id": "xls-1795751588474-29",
+          "type": "match_agree",
+          "stimulus": "Di tepi hutan, seekor burung kecil melihat api mulai membakar rumput kering. Ia segera terbang ke sungai, mengambil air dengan paruhnya, lalu menjatuhkannya ke arah api. Burung lain menertawakannya karena air yang dibawa sangat sedikit. Burung kecil menjawab, “Setidaknya aku melakukan bagian yang bisa kulakukan.” Tidak lama kemudian, hewan-hewan lain ikut membantu memberi tahu penjaga hutan.",
+          "prompt": "Tentukan Sesuai (S) atau Tidak Sesuai untuk setiap pernyataan berdasarkan cerita.",
+          "statements": [
+            {
+              "text": "Burung kecil menunjukkan kepedulian dengan berusaha memadamkan api.",
+              "answer": true
+            },
+            {
+              "text": "Cerita menyatakan bahwa usaha satu makhluk pasti langsung memadamkan kebakaran besar.",
+              "answer": false
+            },
+            {
+              "text": "Tindakan burung kecil mendorong hewan lain untuk ikut mengambil peran.",
+              "answer": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "submissions": [],
+  "examSessions": [],
+  "students": [],
+  "activityLogs": []
+}

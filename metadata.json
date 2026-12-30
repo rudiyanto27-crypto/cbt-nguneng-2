@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix CBT TKA SDN 2 Nguneng",
+  "description": "Aplikasi Ujian Berbasis Komputer (CBT) Tes Kemampuan Akademik SDN 2 Nguneng dengan mode instalasi PWA untuk Android dan Chromebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

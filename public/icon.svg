@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F2A56"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" stroke="#93C5FD" stroke-opacity="0.28" stroke-width="6"/>
+  <!-- Modern Academic Cap -->
+  <path d="M256 116L102 186L256 256L410 186L256 116Z" fill="#FFFFFF"/>
+  <!-- Academic Book / Exam Platform Base -->
+  <path d="M148 238V316C148 338 196 368 256 368C316 368 364 338 364 316V238L256 287L148 238Z" fill="#DBEAFE"/>
+  <!-- Tassel -->
+  <path d="M384 198V294" stroke="#93C5FD" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="384" cy="308" r="16" fill="#93C5FD"/>
+  <!-- Verification Check Badge -->
+  <circle cx="368" cy="368" r="72" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="14"/>
+  <path d="M336 368L358 390L402 344" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
